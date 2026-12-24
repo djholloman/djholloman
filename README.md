@@ -24,7 +24,7 @@
 <h2>What I've been working on...</h2>
 
 - 🔭 I’m currently working on a <b>Power BI Certificate</b>, analyzing famous teams and players in <b>FIFA</b>
-- 🌱 I’m currently building a<b>FinTech</b> dashboard
+- 🌱 I’m currently building a <b>FinTech</b> dashboard
 - 👯 I’m looking to collaborate on <b>OMRI Organic Amendments</b> dataset cleaning
 
 <h2>My Certifications:</h2>
