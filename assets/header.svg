@@ -1,0 +1,19 @@
+<svg fill="none" viewBox="0 0 800 100" width="800" height="100" xmlns="http://w3.org">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://w3.org">
+      <style>
+        @keyframes fadeInSlide {
+          0% { opacity: 0; transform: translateY(15px); }
+          100% { opacity: 1; transform: translateY(0); }
+        }
+        h1 {
+          font-family: system-ui, -apple-system, sans-serif;
+          color: #58a6ff;
+          text-align: center;
+          animation: fadeInSlide 1.2s ease-out forwards;
+        }
+      </style>
+      <h1>Hi there, I'm [Your Name] 👋</h1>
+    </div>
+  </foreignObject>
+</svg>
