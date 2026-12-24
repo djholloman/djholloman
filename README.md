@@ -1,3 +1,5 @@
+![Demo GIF](./assets/AnimatedBanner_Github_Daniel)
+
 <h1>Hi, I'm Daniel! </h1>
 <ul>  
   <li><b>Master of Science</b> in Entrepreneurship</li>
