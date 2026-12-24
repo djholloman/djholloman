@@ -1,4 +1,4 @@
-![Demo GIF](./assets/AnimatedBanner_Github_Daniel)
+![Demo GIF](./assets/AnimatedBanner_Github_Daniel.gif)
 
 <h1>Hi, I'm Daniel! </h1>
 <ul>  
