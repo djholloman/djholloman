@@ -21,7 +21,7 @@
 - <b>Computer Vision:</b> Google Street View Housing Number (SVHN) Digit Identifier
   - [Identifying House Numbers with Computer Vision](https://github.com/djholloman/SVHN)
     
-<h2>What I've been working on...</h2>
+<h2>What I've been working on:</h2>
 
 - 🔭 I’m currently working on a <b>Power BI Certificate</b>, analyzing famous teams and players in <b>FIFA</b>
 - 🌱 I’m currently building a <b>FinTech</b> dashboard
