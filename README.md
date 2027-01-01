@@ -9,6 +9,9 @@
 
 <h2>Featured Repos:</h2>
 
+- <b>Financial Technology Dashboard:</b> FinTech
+  - [StockScreener](https://github.com/djholloman/StockScreener)
+
 - <b>Data Visualization:</b> FoodHub Data Visualization and Analysis
   - [Boosting Delivery Revenue with Attractive Discounts](https://github.com/djholloman/FoodHub_EDA)
 
