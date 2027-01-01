@@ -9,7 +9,7 @@
 
 <h2>Featured Repos:</h2>
 
-- <b>Financial Technology Dashboard:</b> FinTech
+- <b>Financial Technology Dashboard:</b>
   - [StockScreener](https://github.com/djholloman/StockScreener)
 
 - <b>Data Visualization:</b> FoodHub Data Visualization and Analysis
